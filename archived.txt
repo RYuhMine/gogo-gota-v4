@@ -38,3 +38,7 @@ https://android.googleapis.com/packages/ota-api/package/3112570e35e2e29e1dc9ec8d
 https://android.googleapis.com/packages/ota-api/package/e090d9f37b6beed62ada6d82882da71712a0f010.zip
 https://android.googleapis.com/packages/ota-api/package/9424accbb7b931fd3aaa1b208f4aed242f4ae086.zip
 https://android.googleapis.com/packages/ota-api/package/033c8df1a417f2ac6e46ea9057117d5f4095d212.zip
+https://ota.googlezip.net/packages/ota-api/package/3952f6a9d61326a63465b3ad5fe4ea0185743b54.zip
+https://ota.googlezip.net/packages/ota-api/package/370030d37034009c9cb4c5be6099731a6d0409e3.zip
+https://ota.googlezip.net/packages/ota-api/package/a9b6d5fd561894fb43ef3e95fb73edcdc06ae9c0.zip
+https://ota.googlezip.net/packages/ota-api/package/e53849b8afb89fea94f372e5904fbc702ae64753.zip

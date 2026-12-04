@@ -47,3 +47,4 @@ https://ota.googlezip.net/packages/ota-api/package/8b37af262c654373753fb201a8ad3
 https://ota.googlezip.net/packages/ota-api/package/5905045eb21d0f4581cf6cd344534f141a3a9b55.zip
 https://ota.googlezip.net/packages/ota-api/package/4364059891e016216068c6f2c7cdf677dacb7cba.zip
 https://ota.googlezip.net/packages/ota-api/package/974a4aa3fef0c50640f44013b033290f659fc5ad.zip
+https://ota.googlezip.net/packages/ota-api/package/5237ae08ef80b6f23f0192d4947abf82f9b20002.zip
